@@ -1,3 +1,7 @@
+> [!WARNING]
+>
+> Hi! Harmont is officially dead. I have fully diverted my attention towards [Hyper](https://hypervm.sh), a once critical piece of infrastructure for Harmont. If you are looking for Harmont CI, this project is unfortunately sunset.
+
 # harmont-py
 
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
